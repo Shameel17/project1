@@ -1,0 +1,33 @@
+Time resolution is 1 ps
+Starting serial-wrapper test: 6x6 matrix, 288 input bytes
+All 288 input bytes sent. Waiting for serial results...
+Starting serial-wrapper test: 6x6 matrix, 288 input bytes
+All 288 input bytes sent. Waiting for serial results...
+Starting serial-wrapper test: 6x6 matrix, 288 input bytes
+All 288 input bytes sent. Waiting for serial results...
+Starting serial-wrapper test: 6x6 matrix, 288 input bytes
+All 288 input bytes sent. Waiting for serial results...
+All 960 output bytes received.
+
+==============================================
+ SERIAL WRAPPER EVD RESULTS (6x6)
+==============================================
+lambda[0] =    10.7461931799
+lambda[1] =     9.2105275883
+lambda[2] =     8.0350936446
+lambda[3] =     6.9649063554
+lambda[4] =     5.7894724117
+lambda[5] =     4.2538068201
+
+==============================================
+ SERIAL WRAPPER SVD RESULTS (6x6)
+==============================================
+sigma[0]  =    10.7461931799
+sigma[1]  =     9.2105275883
+sigma[2]  =     8.0350936446
+sigma[3]  =     6.9649063554
+sigma[4]  =     5.7894724117
+sigma[5]  =     4.2538068201
+
+PASS: serial wrapper transferred all bytes and numerical checks passed.
+$finish called at time : 18932230 ns : File "C:/Users/ASUS/project_2/project_2.srcs/sim_1/imports/Desktop/tb_qr_eigen_serial_top.v" Line 215

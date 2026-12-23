@@ -1,0 +1,368 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 20-dec-2027.
+#-----------------------------------------------------------
+# Vivado v2026.2 (64-bit)
+# SW Build 6713330 on Sat Nov 07 01:26:36 MST 2026
+# IP Build 6713107 on Fri Nov 06 12:30:50 MST 2026
+# SharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026
+# Start of session at: Tue Dec 22 03:37:03 2026
+# Process ID         : 12248
+# Current directory  : C:/Users/ASUS/project_2/project_2.runs/floating_point_cmp_synth_1
+# Command line       : vivado.exe -log floating_point_cmp.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source floating_point_cmp.tcl
+# Log file           : C:/Users/ASUS/project_2/project_2.runs/floating_point_cmp_synth_1/floating_point_cmp.vds
+# Journal file       : C:/Users/ASUS/project_2/project_2.runs/floating_point_cmp_synth_1\vivado.jou
+# Running On         : Shamthekid
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : AMD Ryzen 7 5800H with Radeon Graphics         
+# CPU Frequency      : 3194 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 16541 MB
+# Swap memory        : 7516 MB
+# Total Virtual      : 24057 MB
+# Available Virtual  : 8213 MB
+#-----------------------------------------------------------
+source floating_point_cmp.tcl -notrace
+create_project: Time (s): cpu = 00:00:13 ; elapsed = 00:00:09 . Memory (MB): peak = 596.781 ; gain = 301.086
+Command: synth_design -top floating_point_cmp -part xc7z020clg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Netlist 29-5289] Load Part complete. Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 881.680 ; gain = 224.023 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 16392
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1480.473 ; gain = 594.250
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'floating_point_cmp' [c:/Users/ASUS/project_2/project_2.gen/sources_1/ip/floating_point_cmp/synth/floating_point_cmp.vhd:77]
+	Parameter C_XDEVICEFAMILY bound to: zynq - type: string 
+	Parameter C_PART bound to: xc7z020clg400-1 - type: string 
+	Parameter C_HAS_ADD bound to: 0 - type: integer 
+	Parameter C_HAS_SUBTRACT bound to: 0 - type: integer 
+	Parameter C_HAS_MULTIPLY bound to: 0 - type: integer 
+	Parameter C_HAS_DIVIDE bound to: 0 - type: integer 
+	Parameter C_HAS_SQRT bound to: 0 - type: integer 
+	Parameter C_HAS_COMPARE bound to: 1 - type: integer 
+	Parameter C_HAS_FIX_TO_FLT bound to: 0 - type: integer 
+	Parameter C_HAS_FLT_TO_FIX bound to: 0 - type: integer 
+	Parameter C_HAS_FLT_TO_FLT bound to: 0 - type: integer 
+	Parameter C_HAS_RECIP bound to: 0 - type: integer 
+	Parameter C_HAS_RECIP_SQRT bound to: 0 - type: integer 
+	Parameter C_HAS_ABSOLUTE bound to: 0 - type: integer 
+	Parameter C_HAS_LOGARITHM bound to: 0 - type: integer 
+	Parameter C_HAS_EXPONENTIAL bound to: 0 - type: integer 
+	Parameter C_HAS_FMA bound to: 0 - type: integer 
+	Parameter C_HAS_FMS bound to: 0 - type: integer 
+	Parameter C_HAS_UNFUSED_MULTIPLY_ADD bound to: 0 - type: integer 
+	Parameter C_HAS_UNFUSED_MULTIPLY_SUB bound to: 0 - type: integer 
+	Parameter C_HAS_UNFUSED_MULTIPLY_ACCUMULATOR_A bound to: 0 - type: integer 
+	Parameter C_HAS_UNFUSED_MULTIPLY_ACCUMULATOR_S bound to: 0 - type: integer 
+	Parameter C_HAS_ACCUMULATOR_A bound to: 0 - type: integer 
+	Parameter C_HAS_ACCUMULATOR_S bound to: 0 - type: integer 
+	Parameter C_HAS_ACCUMULATOR_PRIMITIVE_A bound to: 0 - type: integer 
+	Parameter C_HAS_ACCUMULATOR_PRIMITIVE_S bound to: 0 - type: integer 
+	Parameter C_A_WIDTH bound to: 64 - type: integer 
+	Parameter C_A_FRACTION_WIDTH bound to: 53 - type: integer 
+	Parameter C_B_WIDTH bound to: 64 - type: integer 
+	Parameter C_B_FRACTION_WIDTH bound to: 53 - type: integer 
+	Parameter C_C_WIDTH bound to: 64 - type: integer 
+	Parameter C_C_FRACTION_WIDTH bound to: 53 - type: integer 
+	Parameter C_RESULT_WIDTH bound to: 1 - type: integer 
+	Parameter C_RESULT_FRACTION_WIDTH bound to: 0 - type: integer 
+	Parameter C_COMPARE_OPERATION bound to: 8 - type: integer 
+	Parameter C_LATENCY bound to: 3 - type: integer 
+	Parameter C_MULT_USAGE bound to: 0 - type: integer 
+	Parameter C_BRAM_USAGE bound to: 0 - type: integer 
+	Parameter C_RATE bound to: 1 - type: integer 
+	Parameter C_ACCUM_INPUT_MSB bound to: 32 - type: integer 
+	Parameter C_ACCUM_MSB bound to: 32 - type: integer 
+	Parameter C_ACCUM_LSB bound to: -31 - type: integer 
+	Parameter C_HAS_UNDERFLOW bound to: 0 - type: integer 
+	Parameter C_HAS_OVERFLOW bound to: 0 - type: integer 
+	Parameter C_HAS_INVALID_OP bound to: 0 - type: integer 
+	Parameter C_HAS_DIVIDE_BY_ZERO bound to: 0 - type: integer 
+	Parameter C_HAS_ACCUM_OVERFLOW bound to: 0 - type: integer 
+	Parameter C_HAS_ACCUM_INPUT_OVERFLOW bound to: 0 - type: integer 
+	Parameter C_HAS_ACLKEN bound to: 0 - type: integer 
+	Parameter C_HAS_ARESETN bound to: 0 - type: integer 
+	Parameter C_THROTTLE_SCHEME bound to: 1 - type: integer 
+	Parameter C_HAS_A_TUSER bound to: 0 - type: integer 
+	Parameter C_HAS_A_TLAST bound to: 0 - type: integer 
+	Parameter C_HAS_B bound to: 1 - type: integer 
+	Parameter C_HAS_B_TUSER bound to: 0 - type: integer 
+	Parameter C_HAS_B_TLAST bound to: 0 - type: integer 
+	Parameter C_HAS_C bound to: 0 - type: integer 
+	Parameter C_HAS_C_TUSER bound to: 0 - type: integer 
+	Parameter C_HAS_C_TLAST bound to: 0 - type: integer 
+	Parameter C_HAS_OPERATION bound to: 1 - type: integer 
+	Parameter C_HAS_OPERATION_TUSER bound to: 0 - type: integer 
+	Parameter C_HAS_OPERATION_TLAST bound to: 0 - type: integer 
+	Parameter C_HAS_RESULT_TUSER bound to: 0 - type: integer 
+	Parameter C_HAS_RESULT_TLAST bound to: 0 - type: integer 
+	Parameter C_TLAST_RESOLUTION bound to: 0 - type: integer 
+	Parameter C_A_TDATA_WIDTH bound to: 64 - type: integer 
+	Parameter C_A_TUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_B_TDATA_WIDTH bound to: 64 - type: integer 
+	Parameter C_B_TUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_C_TDATA_WIDTH bound to: 64 - type: integer 
+	Parameter C_C_TUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_OPERATION_TDATA_WIDTH bound to: 8 - type: integer 
+	Parameter C_OPERATION_TUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_RESULT_TDATA_WIDTH bound to: 8 - type: integer 
+	Parameter C_RESULT_TUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_FIXED_DATA_UNSIGNED bound to: 0 - type: integer 
+INFO: [Synth 8-3491] module 'floating_point_v7_2_0' declared at 'c:/Users/ASUS/project_2/project_2.gen/sources_1/ip/floating_point_cmp/hdl/floating_point_v7_2_rfs.vhd:88183' bound to instance 'U0' of component 'floating_point_v7_2_0' [c:/Users/ASUS/project_2/project_2.gen/sources_1/ip/floating_point_cmp/synth/floating_point_cmp.vhd:226]
+INFO: [Synth 8-256] done synthesizing module 'floating_point_cmp' (0#1) [c:/Users/ASUS/project_2/project_2.gen/sources_1/ip/floating_point_cmp/synth/floating_point_cmp.vhd:77]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 1677.125 ; gain = 790.902
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 1677.125 ; gain = 790.902
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 1677.125 ; gain = 790.902
+---------------------------------------------------------------------------------
+INFO: [Netlist 29-5289] Open Elaborated Results complete. Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1677.125 ; gain = 795.445 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Setting Enhanced DCP Attributes complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1677.125 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Netlist complete. Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1677.125 ; gain = 795.445 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] DCP Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1677.125 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Edif Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1677.125 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Constraints 18-14654] Skipping HD inserted LUT1 Buffers
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1677.125 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 85 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Netlist 29-5289] Process Internal Macro Cells complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 1677.125 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Netlist Setup complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1677.125 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Post Process Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.043 . Memory (MB): peak = 1677.125 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Open And Process Netlist complete. Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1677.125 ; gain = 1019.469 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Extract Resynth RTDs complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1677.125 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Floor Plan complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.982 . Memory (MB): peak = 1677.125 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Netlist 29-5289] Process Design Block Model complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1677.125 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Initializing Timer complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1677.125 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Update AIE/NOC connections complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1677.125 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (early) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1677.125 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Shape Building complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 1677.125 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1677.125 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Users/ASUS/project_2/project_2.gen/sources_1/ip/floating_point_cmp/floating_point_cmp_ooc.xdc] for cell 'U0'
+Finished Parsing XDC File [c:/Users/ASUS/project_2/project_2.gen/sources_1/ip/floating_point_cmp/floating_point_cmp_ooc.xdc] for cell 'U0'
+INFO: [Netlist 29-5289] Parse XDC File c:/Users/ASUS/project_2/project_2.gen/sources_1/ip/floating_point_cmp/floating_point_cmp_ooc.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.207 . Memory (MB): peak = 1703.047 ; gain = 0.402 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Early XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.209 . Memory (MB): peak = 1703.047 ; gain = 0.402 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Parsing XDC File [C:/Users/ASUS/project_2/project_2.runs/floating_point_cmp_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/Users/ASUS/project_2/project_2.runs/floating_point_cmp_synth_1/dont_touch.xdc]
+INFO: [Netlist 29-5289] Parse XDC File C:/Users/ASUS/project_2/project_2.runs/floating_point_cmp_synth_1/dont_touch.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1703.047 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Normal XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1703.047 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Late XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1703.047 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Completed Processing XDC Constraints
+
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1703.047 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints (total) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.255 . Memory (MB): peak = 1703.047 ; gain = 25.922 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Opening Design complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1703.047 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1703.047 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 5 instances were transformed.
+  FDE => FDRE: 5 instances
+
+INFO: [Netlist 29-5289] Evaluating Saved Patterns Data complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1703.047 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.143 . Memory (MB): peak = 1703.047 ; gain = 0.000
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1703.047 ; gain = 816.824
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1703.047 ; gain = 816.824
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1703.047 ; gain = 816.824
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 1703.047 ; gain = 816.824
+---------------------------------------------------------------------------------
+INFO: [Synth 8-223] decloning instance 'U0/i_synth/DELAY_DIVIDE_BY_ZERO' (delay__parameterized9) to 'U0/i_synth/DELAY_OVERFLOW'
+INFO: [Synth 8-223] decloning instance 'U0/i_synth/DELAY_DIVIDE_BY_ZERO' (delay__parameterized9) to 'U0/i_synth/DELAY_UNDERFLOW'
+INFO: [Synth 8-223] decloning instance 'U0/i_synth/DELAY_DIVIDE_BY_ZERO' (delay__parameterized9) to 'U0/i_synth/DELAY_ACCUM_OVERFLOW'
+INFO: [Synth 8-223] decloning instance 'U0/i_synth/DELAY_DIVIDE_BY_ZERO' (delay__parameterized9) to 'U0/i_synth/DELAY_ACCUM_INPUT_OVERFLOW'
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 1703.047 ; gain = 816.824
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 1836.684 ; gain = 950.461
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 1856.773 ; gain = 970.551
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 1867.324 ; gain = 981.102
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 2131.012 ; gain = 1244.789
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 2131.012 ; gain = 1244.789
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 2131.012 ; gain = 1244.789
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 2131.012 ; gain = 1244.789
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 2131.012 ; gain = 1244.789
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 2131.012 ; gain = 1244.789
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+------+------+
+|      |Cell  |Count |
++------+------+------+
+|1     |LUT2  |     8|
+|2     |LUT3  |   131|
+|3     |LUT4  |    77|
+|4     |LUT5  |     8|
+|5     |LUT6  |    46|
+|6     |MUXCY |    80|
+|7     |FDE   |     5|
+|8     |FDRE  |   279|
++------+------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 2131.012 ; gain = 1244.789
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:18 ; elapsed = 00:00:31 . Memory (MB): peak = 2131.012 ; gain = 1218.867
+Synthesis Optimization Complete : Time (s): cpu = 00:00:32 ; elapsed = 00:00:34 . Memory (MB): peak = 2131.012 ; gain = 1244.789
+INFO: [Netlist 29-5289] Load Part complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2131.012 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-5289] Open Synthesis Results complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.078 . Memory (MB): peak = 2131.012 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Setting Enhanced DCP Attributes complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2131.012 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.079 . Memory (MB): peak = 2131.012 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] DCP Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2131.012 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Edif Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2131.012 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2131.012 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 85 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Netlist 29-5289] Process Internal Macro Cells complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 2131.012 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Netlist Setup complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2131.012 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Post Process Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.032 . Memory (MB): peak = 2136.105 ; gain = 5.094 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Open And Process Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.120 . Memory (MB): peak = 2136.105 ; gain = 5.094 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Extract Resynth RTDs complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2136.105 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Floor Plan complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.935 . Memory (MB): peak = 2136.117 ; gain = 0.012 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Netlist 29-5289] Process Design Block Model complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2136.117 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Initializing Timer complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.500 . Memory (MB): peak = 2143.762 ; gain = 7.645 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Update AIE/NOC connections complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2143.762 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (early) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.041 . Memory (MB): peak = 2143.762 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Shape Building complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.030 . Memory (MB): peak = 2143.762 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.037 . Memory (MB): peak = 2143.762 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Early XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2143.762 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Normal XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2143.762 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Late XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2143.762 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2143.762 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (late) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.052 . Memory (MB): peak = 2143.773 ; gain = 0.012 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints (total) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.664 . Memory (MB): peak = 2143.773 ; gain = 7.656 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Opening Design complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2143.773 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2143.773 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 26 instances were transformed.
+  (MUXCY,XORCY) => CARRY4: 21 instances
+  FDE => FDRE: 5 instances
+
+Synth Design complete | Checksum: 98232b6
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+78 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:36 ; elapsed = 00:00:40 . Memory (MB): peak = 2143.773 ; gain = 1486.117
+INFO: [Vivado 12-29895] Writing design checkpoint to DCP format
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2143.773 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/ASUS/project_2/project_2.runs/floating_point_cmp_synth_1/floating_point_cmp.dcp' has been generated.
+INFO: [Ipptcl 7-1612] Added synthesis output to IP cache for IP floating_point_cmp, cache-ID = 9615029284822f29
+INFO: [Coretcl 2-1174] Renamed 37 cell refs.
+INFO: [Vivado 12-29895] Writing design checkpoint to DCP format
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2143.773 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/ASUS/project_2/project_2.runs/floating_point_cmp_synth_1/floating_point_cmp.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file floating_point_cmp_utilization_synth.rpt -pb floating_point_cmp_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Dec 22 03:37:59 2026...

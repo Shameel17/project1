@@ -1,0 +1,23 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef" -d "SIM_FAST" \
+"../../../../project_2.srcs/sources_1/imports/design/central_fsm.v" \
+"../../../../project_2.srcs/sources_1/imports/design/diagonal_checker.v" \
+"../../../../project_2.srcs/sources_1/imports/design/evd_output.v" \
+"../../../../project_2.srcs/sources_1/imports/design/fp64_add.v" \
+"../../../../project_2.srcs/sources_1/imports/design/fp64_cmp.v" \
+"../../../../project_2.srcs/sources_1/imports/design/fp64_div.v" \
+"../../../../project_2.srcs/sources_1/imports/design/fp64_mul.v" \
+"../../../../project_2.srcs/sources_1/imports/design/fp64_sqrt.v" \
+"../../../../project_2.srcs/sources_1/imports/design/gram_schmidt.v" \
+"../../../../project_2.srcs/sources_1/imports/design/multiply.v" \
+"../../../../project_2.srcs/sources_1/imports/Desktop/qr_eigen_serial_top.v" \
+"../../../../project_2.srcs/sources_1/imports/design/qr_eigen_top.v" \
+"../../../../project_2.srcs/sources_1/imports/design/rq_combination.v" \
+"../../../../project_2.srcs/sources_1/imports/design/svd_output.v" \
+"../../../../project_2.srcs/sim_1/imports/Desktop/tb_qr_eigen_serial_top.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

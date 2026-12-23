@@ -1,0 +1,45 @@
+Vivado Simulator v2026.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/AMDDesignTools/2026.2/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L xbip_utils_v3_0_18 -L axi_utils_v2_0_14 -L xbip_pipe_v3_0_14 -L xbip_dsp48_wrapper_v3_0_8 -L mult_gen_v12_0_27 -L floating_point_v7_2_0 -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_qr_eigen_serial_top_behav xil_defaultlib.tb_qr_eigen_serial_top xil_defaultlib.glbl -log elaborate.log 
+INFO: [XSIM 43-3493] Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.math_real
+Compiling package ieee.vital_timing
+Compiling package ieee.vital_primitives
+Compiling module xil_defaultlib.central_fsm
+Compiling module xil_defaultlib.fp64_mul
+Compiling architecture muxf7_v of entity unisim.MUXF7 [muxf7_default]
+Compiling architecture muxf8_v of entity unisim.MUXF8 [muxf8_default]
+Compiling architecture muxcy_v of entity unisim.MUXCY [muxcy_default]
+Compiling architecture fdre_v of entity unisim.FDRE [fdre_default]
+Compiling architecture fde_v of entity unisim.FDE [fde_default]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(acascreg=2,adreg=0,alum...]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(adreg=0,dreg=0,inmodere...]
+Compiling architecture xorcy_v of entity unisim.XORCY [xorcy_default]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(acascreg=0,adreg=0,alum...]
+Compiling architecture floating_point_addsub_arch of entity xil_defaultlib.floating_point_addsub [floating_point_addsub_default]
+Compiling module xil_defaultlib.fp64_addsub
+Compiling module xil_defaultlib.fp64_sqrt
+Compiling module xil_defaultlib.fp64_div
+Compiling module xil_defaultlib.gram_schmidt(N=6)
+Compiling module xil_defaultlib.multiply(N=6)
+Compiling module xil_defaultlib.rq_combination(N=6)
+Compiling module xil_defaultlib.evd_output(N=6)
+Compiling module xil_defaultlib.fp64_cmp
+Compiling module xil_defaultlib.diagonal_checker
+Compiling module xil_defaultlib.svd_output(N=6)
+Compiling module xil_defaultlib.qr_eigen_top(N=6)
+Compiling module xil_defaultlib.qr_eigen_serial_top_default
+Compiling module xil_defaultlib.tb_qr_eigen_serial_top
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_qr_eigen_serial_top_behav

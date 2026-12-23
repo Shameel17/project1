@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_qr_eigen_top_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_qr_eigen_top" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="8,152.315000 us"></ZoomStartTime>
+      <ZoomEndTime time="8,162.215001 us"></ZoomEndTime>
+      <Cursor1Time time="8,202.315000 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="218"></NameColumnWidth>
+      <ValueColumnWidth column_width="457"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="14" />
+   <wvobject fp_name="/tb_qr_eigen_top/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_qr_eigen_top/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_qr_eigen_top/start" type="logic">
+      <obj_property name="ElementShortName">start</obj_property>
+      <obj_property name="ObjectShortName">start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_qr_eigen_top/A_in" type="array">
+      <obj_property name="ElementShortName">A_in[2303:0]</obj_property>
+      <obj_property name="ObjectShortName">A_in[2303:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_qr_eigen_top/eigenvalues" type="array">
+      <obj_property name="ElementShortName">eigenvalues[383:0]</obj_property>
+      <obj_property name="ObjectShortName">eigenvalues[383:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_qr_eigen_top/V_flat" type="array">
+      <obj_property name="ElementShortName">V_flat[2303:0]</obj_property>
+      <obj_property name="ObjectShortName">V_flat[2303:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_qr_eigen_top/sigma_flat" type="array">
+      <obj_property name="ElementShortName">sigma_flat[383:0]</obj_property>
+      <obj_property name="ObjectShortName">sigma_flat[383:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_qr_eigen_top/U_flat" type="array">
+      <obj_property name="ElementShortName">U_flat[2303:0]</obj_property>
+      <obj_property name="ObjectShortName">U_flat[2303:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_qr_eigen_top/SV_flat" type="array">
+      <obj_property name="ElementShortName">SV_flat[2303:0]</obj_property>
+      <obj_property name="ObjectShortName">SV_flat[2303:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_qr_eigen_top/done" type="logic">
+      <obj_property name="ElementShortName">done</obj_property>
+      <obj_property name="ObjectShortName">done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_qr_eigen_top/eig_val" type="array">
+      <obj_property name="ElementShortName">eig_val[0:5]</obj_property>
+      <obj_property name="ObjectShortName">eig_val[0:5]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_qr_eigen_top/sig_val" type="array">
+      <obj_property name="ElementShortName">sig_val[0:5]</obj_property>
+      <obj_property name="ObjectShortName">sig_val[0:5]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_qr_eigen_top/ii" type="array">
+      <obj_property name="ElementShortName">ii[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ii[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_qr_eigen_top/N" type="array">
+      <obj_property name="ElementShortName">N[31:0]</obj_property>
+      <obj_property name="ObjectShortName">N[31:0]</obj_property>
+   </wvobject>
+</wave_config>

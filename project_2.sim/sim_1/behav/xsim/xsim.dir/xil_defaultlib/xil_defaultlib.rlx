@@ -1,0 +1,21 @@
+0.7
+2020.2
+Nov  7 2026
+01:28:33
+C:/Users/ASUS/project_2/project_2.gen/sources_1/ip/floating_point_addsub/sim/floating_point_addsub.vhd,1797889859,vhdl,,,,floating_point_addsub,,,,,,,,
+C:/Users/ASUS/project_2/project_2.sim/sim_1/behav/xsim/glbl.v,1789319833,verilog,,,,glbl,,,,,,,,
+C:/Users/ASUS/project_2/project_2.srcs/sim_1/imports/Desktop/tb_qr_eigen_serial_top.v,1797892809,verilog,,,,tb_qr_eigen_serial_top,,,../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef,SIM_FAST,,,,
+C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/Desktop/qr_eigen_serial_top.v,1797895151,verilog,,C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/qr_eigen_top.v,,qr_eigen_serial_top,,,../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef,SIM_FAST,,,,
+C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/central_fsm.v,1797884397,verilog,,C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/diagonal_checker.v,,central_fsm,,,../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef,SIM_FAST,,,,
+C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/diagonal_checker.v,1797884397,verilog,,C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/evd_output.v,,diagonal_checker,,,../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef,SIM_FAST,,,,
+C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/evd_output.v,1797884396,verilog,,C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/fp64_add.v,,evd_output,,,../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef,SIM_FAST,,,,
+C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/fp64_add.v,1797967737,verilog,,C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/fp64_cmp.v,,fp64_addsub,,,../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef,SIM_FAST,,,,
+C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/fp64_cmp.v,1797884397,verilog,,C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/fp64_div.v,,fp64_cmp,,,../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef,SIM_FAST,,,,
+C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/fp64_div.v,1797884397,verilog,,C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/fp64_mul.v,,fp64_div,,,../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef,SIM_FAST,,,,
+C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/fp64_mul.v,1797884397,verilog,,C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/fp64_sqrt.v,,fp64_mul,,,../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef,SIM_FAST,,,,
+C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/fp64_sqrt.v,1797884396,verilog,,C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/gram_schmidt.v,,fp64_sqrt,,,../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef,SIM_FAST,,,,
+C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/gram_schmidt.v,1797965787,verilog,,C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/multiply.v,,gram_schmidt,,,../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef,SIM_FAST,,,,
+C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/multiply.v,1797884397,verilog,,C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/Desktop/qr_eigen_serial_top.v,,multiply,,,../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef,SIM_FAST,,,,
+C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/qr_eigen_top.v,1797884397,verilog,,C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/rq_combination.v,,qr_eigen_top,,,../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef,SIM_FAST,,,,
+C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/rq_combination.v,1797884396,verilog,,C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/svd_output.v,,rq_combination,,,../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef,SIM_FAST,,,,
+C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/svd_output.v,1797884397,verilog,,C:/Users/ASUS/project_2/project_2.srcs/sim_1/imports/Desktop/tb_qr_eigen_serial_top.v,,svd_output,,,../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef,SIM_FAST,,,,

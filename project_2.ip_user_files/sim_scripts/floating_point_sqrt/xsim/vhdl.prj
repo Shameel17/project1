@@ -1,0 +1,5 @@
+vhdl xil_defaultlib  \
+"../../../../project_2.gen/sources_1/ip/floating_point_sqrt/sim/floating_point_sqrt.vhd" \
+
+# Do not sort compile order
+nosort

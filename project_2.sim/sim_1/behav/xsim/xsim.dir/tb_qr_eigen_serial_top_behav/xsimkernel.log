@@ -1,0 +1,4 @@
+Running: xsim.dir/tb_qr_eigen_serial_top_behav/xsimk.exe -simmode gui -wdb tb_qr_eigen_serial_top_behav.wdb -simrunnum 0 -socket 52621
+Design successfully loaded
+Design Loading Memory Usage: 33576 KB (Peak: 33576 KB)
+Design Loading CPU Usage: 77 ms

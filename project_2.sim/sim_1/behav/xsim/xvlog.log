@@ -1,0 +1,30 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/central_fsm.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module central_fsm
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/diagonal_checker.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module diagonal_checker
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/evd_output.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module evd_output
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/fp64_add.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fp64_addsub
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/fp64_cmp.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fp64_cmp
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/fp64_div.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fp64_div
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/fp64_mul.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fp64_mul
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/fp64_sqrt.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fp64_sqrt
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/gram_schmidt.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module gram_schmidt
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/multiply.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module multiply
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/Desktop/qr_eigen_serial_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module qr_eigen_serial_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/qr_eigen_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module qr_eigen_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/rq_combination.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module rq_combination
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ASUS/project_2/project_2.srcs/sources_1/imports/design/svd_output.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module svd_output
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ASUS/project_2/project_2.srcs/sim_1/imports/Desktop/tb_qr_eigen_serial_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_qr_eigen_serial_top

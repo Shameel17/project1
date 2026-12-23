@@ -1,0 +1,1 @@
+floating_point_addsub.vhd,vhdl,xil_defaultlib,../../../../project_2.gen/sources_1/ip/floating_point_addsub/sim/floating_point_addsub.vhd,incdir="../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef"

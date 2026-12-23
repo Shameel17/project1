@@ -1,0 +1,7 @@
+xbip_utils_v3_0_rfs.vhd,vhdl,xbip_utils_v3_0_18,../../../ipstatic/hdl/xbip_utils_v3_0_rfs.vhd,incdir="../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef"
+axi_utils_v2_0_rfs.vhd,vhdl,axi_utils_v2_0_14,../../../ipstatic/hdl/axi_utils_v2_0_rfs.vhd,incdir="../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef"
+xbip_pipe_v3_0_rfs.vhd,vhdl,xbip_pipe_v3_0_14,../../../ipstatic/hdl/xbip_pipe_v3_0_rfs.vhd,incdir="../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef"
+xbip_dsp48_wrapper_v3_0_rfs.vhd,vhdl,xbip_dsp48_wrapper_v3_0_8,../../../ipstatic/hdl/xbip_dsp48_wrapper_v3_0_rfs.vhd,incdir="../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef"
+mult_gen_v12_0_rfs.vhd,vhdl,mult_gen_v12_0_27,../../../ipstatic/hdl/mult_gen_v12_0_rfs.vhd,incdir="../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef"
+floating_point_v7_2_rfs.vhd,vhdl,floating_point_v7_2_0,../../../ipstatic/hdl/floating_point_v7_2_rfs.vhd,incdir="../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef"
+floating_point_addsub.vhd,vhdl,xil_defaultlib,../../../../project_2.gen/sources_1/ip/floating_point_addsub/sim/floating_point_addsub.vhd,incdir="../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef"

@@ -1,0 +1,1 @@
+vopt -l elaborate.log +acc=npr -suppress 10016  -L xil_defaultlib -L xbip_utils_v3_0_18 -L axi_utils_v2_0_14 -L xbip_pipe_v3_0_14 -L xbip_dsp48_wrapper_v3_0_8 -L mult_gen_v12_0_27 -L floating_point_v7_2_0 -L secureip -work xil_defaultlib xil_defaultlib.floating_point_addsub -o floating_point_addsub_opt

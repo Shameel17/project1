@@ -1,0 +1,5 @@
+vhdl xil_defaultlib  \
+"../../../../project_2.gen/sources_1/ip/floating_point_div/sim/floating_point_div.vhd" \
+
+# Do not sort compile order
+nosort
